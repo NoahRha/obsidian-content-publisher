@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-content-publisher",
+  "name": "Content Publisher",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Publish notes as blog posts or YouTube scripts using AI (GPT, Gemini, Claude, GLM)",
+  "author": "Noah",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
